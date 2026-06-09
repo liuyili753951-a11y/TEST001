@@ -1,0 +1,6 @@
+{
+  "name": "小顽星成长守护",
+  "description": "专为小朋友设计的日程管理与学习打卡监督工具。采用可爱的马卡龙配色界面，完美还原打卡热力图、日程时间轴、习惯计时器等功能，并特别增设【家长监督中心】与【星星奖励商店】，让学习打卡充满乐趣与仪式感！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
